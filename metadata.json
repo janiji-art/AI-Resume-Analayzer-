@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Analyzer & Job Match Engine",
+  "description": "A sophisticated tool that uses Gemini AI to analyze resumes against job descriptions, providing detailed skill gap analysis, match scores, and actionable improvement suggestions.",
+  "requestFramePermissions": []
+}
